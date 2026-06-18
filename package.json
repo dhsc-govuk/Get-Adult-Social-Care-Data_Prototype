@@ -13,7 +13,7 @@
     "@x-govuk/govuk-prototype-filters": "2.1.0",
     "accessible-autocomplete": "^3.0.1",
     "govuk-frontend": "5.14.0",
-    "govuk-prototype-kit": "^13.18.1",
+    "govuk-prototype-kit": "^13.20.1",
     "hmrc-frontend": "6.112.0",
     "jquery": "4.0.0",
     "moment": "^2.30.1",
